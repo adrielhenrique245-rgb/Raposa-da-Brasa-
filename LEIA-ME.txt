@@ -1,0 +1,6 @@
+Raposa da Brasa - versao instalavel (PWA)
+
+1. Suba TODA a pasta num site com HTTPS (ex.: GitHub Pages ou Netlify, arrastando a pasta).
+2. Abra o endereco no celular com internet. O jogo baixa e fica disponivel offline.
+3. Android (Chrome): menu > "Instalar app". iPhone (Safari): Compartilhar > "Adicionar a Tela de Inicio".
+4. Para atualizar: troque os arquivos no site. Na proxima vez que abrir o jogo com internet, ele carrega a versao nova. Se nao aparecer, feche e abra de novo uma vez.
